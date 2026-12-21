@@ -4,11 +4,17 @@
 
 ## [Download TTTSandbox for Windows](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/latest/download/TTTSandbox-Setup.exe)
 
-**Game v0.0.8b · Launcher v1.0.3 · Windows 10 or 11 (64-bit)**
+**Game v0.0.8c · Launcher v1.0.3 · Windows 10 or 11 (64-bit)**
 
-This is our first public playtest. TTTSandbox is in early development. Expect bugs and unfinished features. Keep a separate copy of any personal content you want to preserve.
+TTTSandbox is an early development playtest. Expect bugs and unfinished features. Keep a separate copy of any personal content you want to preserve.
 
-[Release notes](ReleaseNotes.md) · [Installation and repair](InstallationGuide.md) · [GitHub release](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/tag/game-105-launcher-1.0.3)
+[Release notes](ReleaseNotes.md) · [Installation and repair](InstallationGuide.md) · [GitHub release](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/tag/game-106-launcher-1.0.3)
+
+## Animated Tokens
+
+Already playing? Open **TTTSandbox Launcher 1.0.3** and select **Update**. Everyone needs v0.0.8c for new online sessions. You can keep your current launcher.
+
+To give a standee a looping animation, right-click a character you control, select **Customize Token** and import a GIF into Casual, Armored or Special. Preview it before confirming. Choose **High**, **Low** or **Disabled** under **Game Menu → Interface Settings**. This only affects your screen.
 
 ## Install and play
 

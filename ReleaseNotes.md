@@ -1,24 +1,12 @@
-# TTTSandbox v0.0.8b — TTTSandboxStudios Windows Release
+# TTTSandbox v0.0.8c — Animated Tokens
 
 2026-12-21 · Launcher 1.0.3 · Windows x64
 
-CHANGED
-- TTTSandboxStudios now provides game and launcher updates. Earlier private testers should install the new launcher once.
-- The launcher now displays the official gold emblem and TTTSANDBOX wordmark.
-- The launcher, installer, shortcuts and Windows game now use the same gold emblem.
-- Gameplay and multiplayer protocol 10 remain unchanged.
-
 ADDED
-- Press Escape to open the Game Menu and browse the hotkey guide.
-- Press H for Health and Combat, or Shift + Tab to follow a miniature.
-- Adjust interface scale and chat text size independently.
-CHANGED
-- Switch between Tactical and Cinematic cameras with V. Tap Tab to center once.
-- The compact Chat Log leaves more room for the board and Action Bars.
-- Base colors now identify players and friendly, neutral or hostile creatures.
-FIXED
-- Joining checks the game version before reserving a player name.
-- Current HP stays within its maximum and base modifiers use the correct rounding.
-KNOWN ISSUES
-- Online sessions require the current signed release. Local tables remain available offline.
-- The original ZIP is a separate installation. Remove it manually only after testing this copy.
+- Preview and loop GIFs on Casual, Armored and Special standees. Use up to 512 × 512 pixels, 100 frames, 5 seconds and 10 MiB. Every frame must last at least 50 ms.
+- Choose High, Low or Disabled in Settings. Prone, unconscious and dead characters show the first frame.
+- Reuse verified artwork across sessions. Clear the 500 MB local artwork cache from Settings without removing active standees.
+
+MULTIPLAYER
+- Everyone at the table needs v0.0.8c (protocol 11). Use Update in Launcher 1.0.3 before joining. No launcher reinstall is needed.
+- Animation is cosmetic. The host checks artwork and permissions. Playback stays local.
