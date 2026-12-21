@@ -1,16 +1,8 @@
 # Install TTTSandbox on Windows
 
-> **First public build coming soon.** These steps apply once TTTSandboxStudios publishes the first Windows release.
+Download the [official installer](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/latest/download/TTTSandbox-Setup.exe) from TTTSandboxStudios for TTTSandbox (Token Tabletop Sandbox). If you tested launcher 1.0.0 through 1.0.2, close it and the game, then run this installer under the same Windows account. Open the replacement launcher and choose Update for the game. Keep your existing game folder.
 
-## Before you start
-
-Use a 64-bit Windows 10 or 11 PC. Visit the [official Releases page](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases) and select **TTTSandbox-Setup.exe** under **Assets**. The launcher downloads the game separately.
-
-The initial installer has no Windows publisher certificate. Windows may show an unknown publisher warning. If you cannot verify its origin, stop and contact TTTSandboxStudios.
-
-If you tested launcher 1.0.0 through 1.0.2, close the game and launcher. Run the new installer once under the same Windows account. Keep your existing game folder and select **Update** in the replacement launcher.
-
-## Install and play
+Use a 64-bit Windows 10 or 11 computer. Download **TTTSandbox-Setup.exe** from the [official release page](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/latest). Check the publisher and source before running software. This initial installer does not have a Windows publisher certificate. Windows may show an unknown publisher warning. If you cannot verify its origin, stop and contact the developer.
 
 1. Run Setup under your usual Windows account. Select the optional desktop shortcut if desired. Open TTTSandbox Launcher from Start.
 2. Read the notes. For another fixed drive, choose a parent folder in Settings before installing. Keep at least 1 GB free for staging. Select **Install** to download the game.

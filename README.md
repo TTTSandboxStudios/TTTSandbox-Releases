@@ -2,9 +2,21 @@
 
 **Token Tabletop Sandbox** is a 3D fantasy tabletop for Windows by **TTTSandboxStudios**.
 
-> **First public build coming soon.** TTTSandbox is in development. The first planned build pairs **TTTSandbox v0.0.8b** with **Launcher v1.0.3**. No public download is available yet.
+## [Download TTTSandbox for Windows](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/latest/download/TTTSandbox-Setup.exe)
 
-[Releases](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases) · [Installation guide](InstallationGuide.md) · [Preview notes](ReleaseNotes.md)
+**Game v0.0.8b · Launcher v1.0.3 · Windows 10 or 11 (64-bit)**
+
+This is our first public playtest. TTTSandbox is in early development. Expect bugs and unfinished features. Keep a separate copy of any personal content you want to preserve.
+
+[Release notes](ReleaseNotes.md) · [Installation and repair](InstallationGuide.md) · [GitHub release](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/tag/game-105-launcher-1.0.3)
+
+## Install and play
+
+1. Download **TTTSandbox-Setup.exe** using the link above. No GitHub account is required.
+2. Run Setup and open **TTTSandbox Launcher** from the Start menu.
+3. Choose **Install** to download the game, then **Play**. You do not need to extract the game ZIP.
+
+> **Windows may show an unknown publisher warning.** The installer has no Windows publisher certificate. Verify that you downloaded it from TTTSandboxStudios and check its SHA-256 against the release page. If you are unsure, stop before running it.
 
 ## Around the table
 
@@ -19,13 +31,3 @@ One Game Master hosts a private table for up to eight players. Explore a hex map
 The Game Master selects **Online**, chooses **Host Game** and shares the invitation code privately. Players choose **Join Game** and enter the code. Online play uses Unity Relay, so the host does not need to forward ports. Everyone needs the current game build.
 
 Choose **Local** for a table on one computer or a trusted local network.
-
-## Install when the first build is available
-
-1. On a 64-bit Windows 10 or 11 PC, open [Releases](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases) and download **TTTSandbox-Setup.exe** from the latest release.
-2. Run the installer and open **TTTSandbox Launcher** from the Start menu.
-3. Select **Install** to download the game, then **Play**. The launcher handles the game ZIP for you.
-
-The initial installer has no Windows publisher certificate. If Windows displays a warning, check the download source before proceeding. See the [installation guide](InstallationGuide.md) for updates, offline play and repairs.
-
-This is the official distribution repository for TTTSandbox installers, updates and release notes.
