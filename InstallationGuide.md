@@ -1,10 +1,10 @@
 # Install TTTSandbox on Windows
 
-## Update to v0.0.8c
+## Update to v0.0.8d
 
 1. Finish your session and close the game. Open **TTTSandbox Launcher 1.0.3**. If it was already open, choose **Settings → Check for game and launcher updates**.
-2. Check that the latest version reads **v0.0.8c**. Select **Update** and leave the launcher open while it downloads and verifies the game. There is no need to reinstall Launcher 1.0.3.
-3. Once **Installed** reads **v0.0.8c**, choose **Play**. Everyone joining a new online table needs the same update (release 106, protocol 11).
+2. Check that the latest version reads **v0.0.8d**. Select **Update** and leave the launcher open while it downloads and verifies the game. There is no need to reinstall Launcher 1.0.3.
+3. Once **Installed** reads **v0.0.8d**, choose **Play**. Everyone joining a new online table needs the same update (release 107, protocol 12).
 
 If you prefer to update later, choose **Play offline**. Updating or repairing the game preserves your artwork cache. To clear downloaded artwork, open **Game Menu → Interface Settings → Clear Artwork Cache** and confirm. Keep your original artwork files separately.
 

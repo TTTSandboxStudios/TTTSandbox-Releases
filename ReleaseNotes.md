@@ -1,12 +1,17 @@
-# TTTSandbox v0.0.8c — Animated Tokens
+# TTTSandbox v0.0.8d — Navigation and Character Overhaul
 
 2026-12-21 · Launcher 1.0.3 · Windows x64
 
-ADDED
-- Preview and loop GIFs on Casual, Armored and Special standees. Use up to 512 × 512 pixels, 100 frames, 5 seconds and 10 MiB. Every frame must last at least 50 ms.
-- Choose High, Low or Disabled in Settings. Prone, unconscious and dead characters show the first frame.
-- Reuse verified artwork across sessions. Clear the 500 MB local artwork cache from Settings without removing active standees.
+NAVIGATION
+- Move in eight directions on a beveled square battlefield. Each step costs 5 ft, including diagonals. Routes favor straight paths and respect the full size of each creature.
+- Click N, E, S or W on the rotating compass to turn your camera. Toggle the compass and board letters separately in Interface Settings.
+
+TARGETING
+- Preview circles, squares, cones, lines, rectangles and rings. Directional areas snap to eight bearings. Shift-click to exclude a creature and press Space to confirm.
+
+APPEARANCE
+- Customize six independent artwork slots, including animated GIFs. Special is cosmetic.
+- Mark weapons in the item editor. Sheathed weapons keep their weight. Enter Unarmed to leave equipped weapons behind and exit to restore them.
 
 MULTIPLAYER
-- Everyone at the table needs v0.0.8c (protocol 11). Use Update in Launcher 1.0.3 before joining. No launcher reinstall is needed.
-- Animation is cosmetic. The host checks artwork and permissions. Playback stays local.
+- Early development playtest. Everyone needs v0.0.8d (protocol 12) for new online sessions. Choose Update in Launcher 1.0.3. No launcher reinstall is needed.
