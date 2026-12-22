@@ -1,6 +1,6 @@
 # Install TTTSandbox on Windows
 
-For v0.0.8.1, keep Launcher 1.0.3 and select **Update** with the game closed. The GM and every player need the same version. Use the instructions below for a first installation.
+For v0.0.8.2, keep Launcher 1.0.3 and select **Update** with the game closed. The GM and every player need the same version. Use the instructions below for a first installation.
 
 Download the [official installer](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/latest/download/TTTSandbox-Setup.exe) from TTTSandboxStudios for TTTSandbox (Token Tabletop Sandbox). If you tested launcher 1.0.0 through 1.0.2, close it and the game, then run this installer under the same Windows account. Open the replacement launcher and choose Update for the game. Keep your existing game folder.
 

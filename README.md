@@ -4,19 +4,19 @@
 
 ## [Download TTTSandbox for Windows](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/latest/download/TTTSandbox-Setup.exe)
 
-**Game v0.0.8.1 · Launcher v1.0.3 · Windows 10 or 11 (64-bit)**
+**Game v0.0.8.2 · Launcher v1.0.3 · Windows 10 or 11 (64-bit)**
 
 TTTSandbox is an early development playtest. Expect bugs and unfinished features. Keep a separate copy of any personal content you want to preserve.
 
-[Release notes](ReleaseNotes.md) · [Installation and repair](InstallationGuide.md) · [GitHub release](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/tag/game-108-launcher-1.0.3)
+[Release notes](ReleaseNotes.md) · [Installation and repair](InstallationGuide.md) · [GitHub release](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/tag/game-109-launcher-1.0.3)
 
-## Combat Automation and Roleplay
+## Combat Animations and Audio
 
-Already playing? Open **TTTSandbox Launcher 1.0.3** and select **Update**. Everyone needs v0.0.8.1 for new online sessions. You can keep your current launcher.
+Already playing? Open **TTTSandbox Launcher 1.0.3** and select **Update**. Everyone needs v0.0.8.2 for new online sessions. You can keep your current launcher.
 
-- Execute an attack and review damage after defenses. Press **Space** to resolve, or use a defensive ability granted by your GM. Healing and temporary HP apply automatically.
-- Press **Enter** to chat. Select a speaker and language for **/s** and **/y**. Use **/me** for actions or **/ooc** for the whole table. Right-click a neighbor or type **/w** to whisper within five feet. The GM can read all whispers.
-- GMs can use **/gm** for a table-wide announcement and **Shift + Space** to freeze or resume play. Camera controls and chat stay available.
+- Select a miniature, press **P** and edit an ability. Open **Animation Studio**, try a preset and apply it. Save the ability to use it in a session.
+- Customize attacks, elemental trails and sound. Use **Shift + V** to manage persistent visuals. Choose **Effects & Audio** in the game menu to adjust your local mix.
+- The GM still resolves combat. Visual effects do not add damage, change movement or apply conditions.
 
 ## Install and play
 
