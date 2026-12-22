@@ -1,18 +1,10 @@
 # Install TTTSandbox on Windows
 
-## Update to v0.0.8d
-
-1. Finish your session and close the game. Open **TTTSandbox Launcher 1.0.3**. If it was already open, choose **Settings → Check for game and launcher updates**.
-2. Check that the latest version reads **v0.0.8d**. Select **Update** and leave the launcher open while it downloads and verifies the game. There is no need to reinstall Launcher 1.0.3.
-3. Once **Installed** reads **v0.0.8d**, choose **Play**. Everyone joining a new online table needs the same update (release 107, protocol 12).
-
-If you prefer to update later, choose **Play offline**. Updating or repairing the game preserves your artwork cache. To clear downloaded artwork, open **Game Menu → Interface Settings → Clear Artwork Cache** and confirm. Keep your original artwork files separately.
-
-## First installation
+For v0.0.8.1, keep Launcher 1.0.3 and select **Update** with the game closed. The GM and every player need the same version. Use the instructions below for a first installation.
 
 Download the [official installer](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/latest/download/TTTSandbox-Setup.exe) from TTTSandboxStudios for TTTSandbox (Token Tabletop Sandbox). If you tested launcher 1.0.0 through 1.0.2, close it and the game, then run this installer under the same Windows account. Open the replacement launcher and choose Update for the game. Keep your existing game folder.
 
-Use a 64-bit Windows 10 or 11 computer. Download **TTTSandbox-Setup.exe** from the [official release page](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/latest). Check the publisher and source before running software. The installer does not have a Windows publisher certificate. Windows may show an unknown publisher warning. If you cannot verify its origin, stop and contact the developer.
+Use a 64-bit Windows 10 or 11 computer. Download **TTTSandbox-Setup.exe** from the [official release page](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/latest). Check the publisher and source before running software. This initial installer does not have a Windows publisher certificate. Windows may show an unknown publisher warning. If you cannot verify its origin, stop and contact the developer.
 
 1. Run Setup under your usual Windows account. Select the optional desktop shortcut if desired. Open TTTSandbox Launcher from Start.
 2. Read the notes. For another fixed drive, choose a parent folder in Settings before installing. Keep at least 1 GB free for staging. Select **Install** to download the game.
