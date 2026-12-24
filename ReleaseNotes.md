@@ -1,12 +1,44 @@
-# TTTSandbox v0.0.8.2 — Combat Animations and Audio
+# TTTSandbox v0.0.8.3 — Conditions, Buffs & Debuffs
 
-2026-12-21 · Launcher 1.0.3 · Windows x64
+2026-12-24 · Launcher 1.0.3 · Windows x64
 
-COMBAT ANIMATIONS AND AUDIO
-- Open Animation Studio in the Ability Book editor to preview miniature attacks, pixel effects and sounds. Apply a preset and save the ability.
-- Customize projectile travel, dual elements, impacts, returns and persistent area effects. Use Shift + V to manage active visuals. V still changes camera view.
-- Share animation presets through chat. Use the game menu for local effects and volume controls.
-- Look for green healing crosses and optional private resource bubbles. The GM still resolves combat. Persistent effects are cosmetic and clear when combat ends.
+TTTSandbox v0.0.8.3 — Conditions, Buffs & Debuffs
 
-WINDOWS PLAYTEST
-- Close the game and select Update in Launcher 1.0.3. Everyone needs v0.0.8.2 for online play.
+Release 110
+
+This update introduces a dedicated status effect system, expanding the possibilities for custom abilities, spells, character features and combat encounters.
+
+NEW FEATURES
+
+- Conditions, Buffs & Debuffs — Apply and manage effects that influence characters throughout combat.
+
+- Ability Book Effects Editor — Configure effects directly within custom abilities.
+
+- Concentration — Manage concentration-dependent effects and interruptions.
+
+- Rage — Introduce character rage mechanics into combat encounters.
+
+- Incapacitation — Apply restrictions associated with incapacitated characters.
+
+- Periodic Effects — Support recurring effects during combat.
+
+- Effect Stacking — Manage multiple simultaneous effects and their interactions.
+
+- Status Icons — Visually identify active character effects.
+
+- GM Controls — Expanded administrative control over active conditions and effects.
+
+- Animation Studio Integration — Integrate visual feedback with the new effects system.
+
+MULTIPLAYER
+
+- Synchronized condition application, removal and expiration.
+- Host-authoritative effect management.
+- Effect synchronization during reconnection.
+- Updated multiplayer protocol to version 15.
+
+COMPATIBILITY
+
+All participants must update to v0.0.8.3 for compatible online multiplayer sessions.
+
+Launcher v1.0.3 remains unchanged.

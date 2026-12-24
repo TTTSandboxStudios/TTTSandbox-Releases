@@ -4,19 +4,19 @@
 
 ## [Download TTTSandbox for Windows](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/latest/download/TTTSandbox-Setup.exe)
 
-**Game v0.0.8.2 · Launcher v1.0.3 · Windows 10 or 11 (64-bit)**
+**Game v0.0.8.3 · Launcher v1.0.3 · Windows 10 or 11 (64-bit)**
 
 TTTSandbox is an early development playtest. Expect bugs and unfinished features. Keep a separate copy of any personal content you want to preserve.
 
-[Release notes](ReleaseNotes.md) · [Installation and repair](InstallationGuide.md) · [GitHub release](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/tag/game-109-launcher-1.0.3)
+[Release notes](ReleaseNotes.md) · [Installation and repair](InstallationGuide.md) · [GitHub release](https://github.com/TTTSandboxStudios/TTTSandbox-Releases/releases/tag/game-110-launcher-1.0.3)
 
-## Combat Animations and Audio
+## Conditions, Buffs & Debuffs
 
-Already playing? Open **TTTSandbox Launcher 1.0.3** and select **Update**. Everyone needs v0.0.8.2 for new online sessions. You can keep your current launcher.
+Already playing? Close the game, open **TTTSandbox Launcher 1.0.3** and choose **Update**. Keep your current launcher. Everyone needs **v0.0.8.3** to start or join a new online session.
 
-- Select a miniature, press **P** and edit an ability. Open **Animation Studio**, try a preset and apply it. Save the ability to use it in a session.
-- Customize attacks, elemental trails and sound. Use **Shift + V** to manage persistent visuals. Choose **Effects & Audio** in the game menu to adjust your local mix.
-- The GM still resolves combat. Visual effects do not add damage, change movement or apply conditions.
+- Open the **Ability Book** and use the **Effects** editor to add conditions, buffs or debuffs to an ability.
+- Track concentration, rage and incapacitation with status icons. Configure effects that repeat or stack during combat.
+- The GM can manage active effects. Other players see changes as effects are applied, removed or expire.
 
 ## Install and play
 
@@ -28,7 +28,7 @@ Already playing? Open **TTTSandbox Launcher 1.0.3** and select **Update**. Every
 
 ## Around the table
 
-One Game Master hosts a private table for up to eight players. Explore a square grid together, then switch to turn-based combat when an encounter begins. Each player can pan, rotate and zoom their own camera without changing anyone else’s view.
+One Game Master hosts a private table for up to eight players. Explore a hex grid together, then switch to turn-based combat when an encounter begins. Each player can pan, rotate and zoom their own camera without changing anyone else’s view.
 
 - **Game Masters** assign miniatures to players, manage turns and choose when to reveal hidden rolls.
 - **Players** move their assigned miniatures, manage character sheets and equipment, and use the action bar to target attacks.
