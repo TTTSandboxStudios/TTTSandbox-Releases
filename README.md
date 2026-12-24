@@ -28,7 +28,7 @@ Already playing? Close the game, open **TTTSandbox Launcher 1.0.3** and choose *
 
 ## Around the table
 
-One Game Master hosts a private table for up to eight players. Explore a hex grid together, then switch to turn-based combat when an encounter begins. Each player can pan, rotate and zoom their own camera without changing anyone else’s view.
+One Game Master hosts a private table for up to eight players. Explore a square grid together, then switch to turn-based combat when an encounter begins. Each player can pan, rotate and zoom their own camera without changing anyone else’s view.
 
 - **Game Masters** assign miniatures to players, manage turns and choose when to reveal hidden rolls.
 - **Players** move their assigned miniatures, manage character sheets and equipment, and use the action bar to target attacks.
